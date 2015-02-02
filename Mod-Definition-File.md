@@ -11,7 +11,7 @@ Mods are created and defined in their own folders inside of the `mods` directory
 `version` A version number for this mod, can be a number or a string.  
 
 ### hooks
-`hooks` An array of objects with a `hook_id` and a `script_path` key. Hooks are loaded after the specified Payday lua file (`hook_id`) is ran. Hooks are equivalent to post-require scripts in the old Lua hook.
+`hooks` An array of objects with a `hook_id` and a `script_path` key. Hooks are loaded after the specified Payday lua file (`hook_id`) is ran. Hooks are equivalent to post-require scripts in the old Lua hook.  
 `hook_id` The name and path of the Payday lua file for which to run the `script_path` before.  
 `script_path` The name of the script file to run, relative to your mod directory.  
 
@@ -19,7 +19,7 @@ Mods are created and defined in their own folders inside of the `mods` directory
 	right: lua/hello_world.lua  
 
 ### pre_hooks
-`pre_hooks` An array of objects with a `hook_id` and a `script_path` key. Pre-hooks are loaded before the specified Payday lua file (`hook_id`) is ran.  Pre-hooks are equivalent to pre-require scripts in the old Lua hook.
+`pre_hooks` An array of objects with a `hook_id` and a `script_path` key. Pre-hooks are loaded before the specified Payday lua file (`hook_id`) is ran.  Pre-hooks are equivalent to pre-require scripts in the old Lua hook.  
 `hook_id` The name and path of the Payday lua file for which to run the `script_path` before.  
 `script_path` The name of the script file to run, relative to your mod directory.  
 
