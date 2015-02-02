@@ -24,9 +24,9 @@ Mods are created and defined in their own folders inside of the `mods` directory
 `script_path` The name of the script file to run, relative to your mod directory.  
 
 ### persist_scripts
-`persist_scripts` An array of objects with a `global` and a `script_path` key. `script_path` will be every frame ran once the menu/game update loop begins until the `global` is set to anything other than `false` or `nil`.
-`global` A unique global variable that must be set by your `script_path` file.
-`script_path` The name of the script file to run every frame until `global` is set.
+`persist_scripts` An array of objects with a `global` and a `script_path` key. `script_path` will be every frame ran once the menu/game update loop begins until the `global` is set to anything other than `false` or `nil`.  
+`global` A unique global variable that must be set by your `script_path` file.  
+`script_path` The name of the script file to run every frame until `global` is set.  
 
 ### keybinds
 `keybinds` An array of objects containing generic keybind information. Will be automatically added to a `Mods Keybinds` menu in the options menu if defined. Keybinds can be set and customized in this menu, and will automatically be saved and loaded by the mod manager.  
