@@ -2,9 +2,7 @@ Your mod definition file is what the Payday 2 BLT uses to load your mod. It is a
 To setup your definition, simply create a text file `mod.txt` in your mod directory, and setup your required basic details, hooks,
 persist-scripts, and keybinds.  
 
----
-
-### Base Mod Definition
+## Base Mod Definition
 
 The base definition for your mod. Contains the basic information of your mod.  
 
@@ -24,7 +22,7 @@ The base definition for your mod. Contains the basic information of your mod.
 		"priority" : 10
 	}
 
-### Hooks
+## Hooks
 
 _Previously Post-Require Scripts in PD2Hook.yml_  
 The Payday 2 files to hook and run a specified lua script after. The hooks key is an array of objects.
@@ -44,7 +42,7 @@ The Payday 2 files to hook and run a specified lua script after. The hooks key i
 		}
 	]
 
-### Pre-Hooks
+## Pre-Hooks
 
 _Previously Pre-Require Scripts in PD2Hook.yml_
 Identical to `Hooks`, except that these will run **before** the Payday 2 script defined in `hook_id`.
@@ -60,7 +58,7 @@ Identical to `Hooks`, except that these will run **before** the Payday 2 script 
 		}
 	]
 
-### Persist Scripts
+## Persist Scripts
 
 _Previous Persist-Scripts in PD2Hook.yml_  
 A script in `script_path` which is run every frame until the global variable specified in `global` is set to anything other than false or nil.  
@@ -80,7 +78,7 @@ A script in `script_path` which is run every frame until the global variable spe
 		}
 	]
 
-### Json-Keybinds
+## Json-Keybinds
 
 _Previously Keybinds in PD2Hook.yml_  
 A script to run when a key is pressed. These keybinds can be customized in-game, instead of being set to a specific hard-coded key.  
@@ -107,7 +105,7 @@ Use `false` if you wish to just type a name and description in.
 		}
 	]
 
-### Complete Example
+## Complete Example
 
 	{
 		"name" : "An Example Mod",
