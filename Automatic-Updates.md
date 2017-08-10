@@ -12,12 +12,10 @@ and another mod installed instead during an update._
 There are also some special considerations which should be made when creating your mod if you will want to incorporate automatic updates. Read these carefully,
 or you may cause users to lose their save data for your mod, damage your modifications installation, or damage a users Payday installation.  
 
----
-
 ## Mod Definition File
 Your mod will require it's mod definition file updating before your automatic updates will work. This is done via adding an `updates` key to your mod definition file.
 
-### Updates Key
+## Updates Key
 The `updates` key is an array of objects with specific keys to tell the mod manager how to handle updating your mod.  
 `revision` An integer or float key which contains the number which will be compared to the latest server version for deciding if an update is required or not.  
 `identifier` A string key containing the identifier of your mod. This is used to check the correct mods on the PaydayMods API, and to download and update the correct mod when required.  
@@ -39,8 +37,6 @@ For installing and updating the accompanying mod_overrides of your mod, this val
 			"display_name" : "GoonMod Weapon Customizer"
 		}
 	]
-
----
 
 ## Updating Your Mod
 Once you've added your `updates` key to your mod definition, and setup your mod on the Mod Manager, you can prepare your mod for upload to the server, and to put an update out.  
