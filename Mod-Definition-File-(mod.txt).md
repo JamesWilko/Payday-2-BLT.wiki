@@ -13,7 +13,8 @@ The base definition for your mod. Contains the basic information of your mod.
 `version` A friendly version number that will displayed in the in-game mod manager.  
 `priority` An integer, from 0 to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods.  
 `blt_version` The version of the BLT that this mod is made for, should be set to 2 as of writing.  
-`image` A string to a .png, .tga, or .dds file in the mod folder to be used as the image for this mod.
+`image` A string to a .png, .tga, or .dds file in the mod folder to be used as the image for this mod.  
+`color` A space-separated RGB string for the background color for this mod's tile in the Mod Manager.
 
 	{
 		"name" : "An Example Mod",
@@ -23,6 +24,7 @@ The base definition for your mod. Contains the basic information of your mod.
 		"version" : "1.0",
 		"priority" : 10,
 		"blt_version" : 2,
+		"color" : "0 255 255"
 	}
 
 ## Hooks
