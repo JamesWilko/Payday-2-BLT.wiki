@@ -1,12 +1,12 @@
 
-### log( str )
+## log( str )
 Prints a string to the developer console, and saves it in the log file.  
 `str` The string to be logged
 
 	log( "Hello World!" )
 	log( tostring(managers.player:player_unit():key()) )
 
-### dohttpreq( url, callback(data, id), [progress_callback(id, bytes, total_bytes)] )
+## dohttpreq( url, callback(data, id), [progress_callback(id, bytes, total_bytes)] )
 Performs a HTTP/S request to the specified URL. If successful, returns any retrieved data to the callback.  
 `url` The URL to attempt to retrieve data from.  
 `returns` An ID for the current HTTP request.  
@@ -33,7 +33,7 @@ Performs a HTTP/S request to the specified URL. If successful, returns any retri
 		end
 	)
 
-### unzip( zip_file, extract_dir )
+## unzip( zip_file, extract_dir )
 Unzips the contents of a specified `zip_file` and places all contents in the directory `extract_dir`. Unzipping archives is slow and is **not** multithreaded, and should only be done during the menu state.  
 `zip_file` The zip archive which you wish to extract the contents of.  
 `extract_dir` The directory where the contents of ther archive `zip_file` should be extracted to.  
