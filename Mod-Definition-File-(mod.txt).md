@@ -12,6 +12,8 @@ The base definition for your mod. Contains the basic information of your mod.
 `contact` Some form of contact details for your users to contact you from.  
 `version` A friendly version number that will displayed in the in-game mod manager.  
 `priority` An integer, from 0 to 1000, that determines the order in which mods load. This should only be used for mods which act as dependencies for other mods.  
+`blt_version` The version of the BLT that this mod is made for, should be set to 2 as of writing.  
+`image` A string to a .png, .tga, or .dds file in the mod folder to be used as the image for this mod.
 
 	{
 		"name" : "An Example Mod",
@@ -19,7 +21,8 @@ The base definition for your mod. Contains the basic information of your mod.
 		"author" : "James Wilkinson",
 		"contact" : "jw@jameswilko.com",
 		"version" : "1.0",
-		"priority" : 10
+		"priority" : 10,
+		"blt_version" : 2,
 	}
 
 ## Hooks
