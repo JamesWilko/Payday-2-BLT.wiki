@@ -13,6 +13,7 @@ This is the documentation for the Lua component of the Payday 2 BLT. All of the 
 	- [Hooks](Hooks)
 	- [QuickMenu](QuickMenu)
 	- [JSON](json)
+	- [Notifications](Notifications)
 	- [Utilities](Utilities)
 - Networking
 	- [Lua Networking](Lua-Networking)
