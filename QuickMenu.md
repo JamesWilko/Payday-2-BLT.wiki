@@ -29,7 +29,7 @@ Creates a QuickMenu using the provided `title`, `message`, and `options` and ret
 
 
 ## QuickMenu:show()
-_Can also be called with QuickMenu:Show()_
+_Can also be called with QuickMenu:Show()_  
 Displays the specified QuickMenu to the user.  
 
 	local menu = QuickMenu:new( "My Title", "A test message.", {} )
@@ -37,7 +37,7 @@ Displays the specified QuickMenu to the user.
 
 
 ## QuickMenu:hide()
-_Can also be called with QuickMenu:Hide()_
+_Can also be called with QuickMenu:Hide()_  
 Hides the specified QuickMenu without removing it, so that it can be shown to the user again.  
 
 	local menu = QuickMenu:new( "My Title", "A test message.", {}, true )
