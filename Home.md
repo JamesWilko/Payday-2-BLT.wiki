@@ -1,19 +1,19 @@
 This is the documentation for the Lua component of the Payday 2 BLT. All of the included Lua libraries are documented here, so that you can learn how to use them.  
 
 - Mods
-	- [Mod Definition File](../Mod-Definition-File-(mod.txt))
-	- [Automatic Updates](../Automatic-Updates)
-	- [PaydayMods Manager](../PaydayMods-Mod-Manager)
+	- [Mod Definition File](Mod-Definition-File-(mod.txt))
+	- [Automatic Updates](Automatic-Updates)
+	- [PaydayMods Manager](PaydayMods-Mod-Manager)
 - Globals
-	- [Global Variables](../Global-Variables)
-	- [Global Functions](../Global-Lua-Functions)
-	- [Files/IO Library](../File-IO-Library)
-	- [Debug Console](../Debug-Console)
+	- [Global Variables](Global-Variables)
+	- [Global Functions](Global-Lua-Functions)
+	- [Files/IO Library](File-IO-Library)
+	- [Debug Console](Debug-Console)
 - Lua
-	- [Hooks](../Hooks)
-	- [QuickMenu](../QuickMenu)
-	- [JSON](../json)
-	- [Utilities](../Utilities)
+	- [Hooks](Hooks)
+	- [QuickMenu](QuickMenu)
+	- [JSON](json)
+	- [Utilities](Utilities)
 - Networking
 	- [LuaNetwork](lua/network/network.md)
 	- [Hooks](lua/network/hooks.md)
