@@ -15,9 +15,8 @@ This is the documentation for the Lua component of the Payday 2 BLT. All of the 
 	- [JSON](json)
 	- [Utilities](Utilities)
 - Networking
-	- [LuaNetwork](lua/network/network.md)
-	- [Hooks](lua/network/hooks.md)
-	- [Extensions](lua/network/extensions.md)
+	- [Lua Networking](Lua-Networking)
+	- [Network Hooks](Lua-Networking-Hooks)
 
 - Outdated
 	- [Menu Helper](lua/menu/menu_helper.md)
