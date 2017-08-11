@@ -1,7 +1,7 @@
 
 Certain hooks are called when a Lua network event is received from another player. In order to make use of the data received from other players, your mod should make use of the hooks in order to process the data received and call the appropriate functions required.  
 
-For more information on listening to hooks, see the main [Hooks](../Hooks) page.
+For more information on listening to hooks, see the main [Hooks](Hooks) page.
 
 ## NetworkReceivedData( sender, id, data )
 The name of the hook that is called everytime any data is received via LuaNetworking from another player.  
