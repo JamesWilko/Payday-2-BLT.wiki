@@ -94,3 +94,41 @@ Identical to `Net:SendToPeer`, except the first argument is a peer ID, or table 
 	local exclude = { 1, 2 }
 	local message_text = "This message will be send to everybody who's peer ID does not appear in the exlude table"
 	LuaNetworking:SendToPeersExcept( exclude, "PrivateMessage", message_text )
+
+
+## LuaNetworking:TableToString( tbl )
+Converts a table into a string which is able to sent through the Networking functions. It will only perform a shallow conversion, meaning it should not be used with nested tables.  
+`tbl` The table to be converted into a string.  
+`returns` A string representation of the table passed into the function.  
+
+	local tbl = { 1, 2, 3, 4, "hello world!" }
+	local str = LuaNetworking:TableToString( tbl )
+	LuaNetworking:SendToPeers( "NetworkTableStringTest", str )
+
+
+## LuaNetworking:StringToTable( str )
+Converts a formatted string into a table. Should be used for turning a networked table sent as a string back into its original table.  
+`str` The formatted string to attempt to convert back into a table.  
+`returns` A table containing the formatted data from `str`.  
+
+	local str = "key|value,key2|another value,another key|yet another value"
+	local tbl = LuaNetworking:StringToTable( str )
+
+
+## LuaNetworking:ColourToString( col )
+Converts a colour into a formatted string, which is able to be sent through the Networking functions.  
+`col` The colour to be converted into a formatted string.  
+`returns` A formatted string containing the colour data from `col`.  
+
+	local color = Color.red
+	local col_str = LuaNetworking:ColourToString( color )
+	LuaNetworking:SendToPeers( "NetworkColourStringTest", col_str )
+
+
+## LuaNetworking:StringToColour( str )
+Converts a formatted string into a colour. Should be used for turning a networking colour sent as a string back to its original object.  
+`str` The formatted string to attempt to convert back into a Color object.  
+`returns` A Color object containing the original colour.
+
+	local col_str = "r:1.0000|g:0.2125|b:0.4568|a:1.0000"
+	local color = LuaNetworking:StringToColor( col_str )
