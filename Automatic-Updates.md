@@ -27,7 +27,7 @@ For installing and updating the accompanying mod_overrides of your mod, this val
 	"updates" : [
 		{
 			"revision" : 12,
-			"identifier" : "goonmod",
+			"identifier" : "goonmod"
 		},
 		{
 			"revision" : 10,
